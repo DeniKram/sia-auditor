@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# collected chain data and per-address results: never commit
+data/
+*.parquet
+*.jsonl
+inference_summary.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
